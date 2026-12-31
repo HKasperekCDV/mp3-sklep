@@ -14,7 +14,7 @@ Sklep w formacie ZIP: [ostatnia wersja, czyli v1.0.3](https://github.com/HKasper
 
 ### Wordpress playground
 
-Mona uruchomić [Jednym kliknięciem](playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/HKasperekCDV/mp3-sklep/refs/heads/main/blueprint.json)
+Mona uruchomić [Jednym kliknięciem](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/HKasperekCDV/mp3-sklep/refs/heads/main/blueprint.json)
 
 ## GitHub Codespaces
 1. Uruchom codespaces i wpisz w terminalu `./przygotuj-sklep.sh`
