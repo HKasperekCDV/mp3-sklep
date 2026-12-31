@@ -26,6 +26,7 @@ Mona uruchomić [Jednym kliknięciem](https://playground.wordpress.net/?blueprin
 dane logowania admina:
 
 username: admin
+
 password: 4z^x%F5%WM67!5Ui)HAIrpSJ
 
 2fa jest u mnie, więc musimy uzyc kodów zapasowych:
