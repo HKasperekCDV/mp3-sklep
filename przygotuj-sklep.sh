@@ -2,7 +2,7 @@
 
 set -e
 
-ZIP_URL="https://github.com/HKasperekCDV/mp3-sklep/releases/download/v0.1.0/efficient_hardware_30_12_2026_21_43.zip"
+ZIP_URL="https://github.com/HKasperekCDV/mp3-sklep/releases/download/v0.1.5/efficient_hardware_31_12_2026_15_19.zip"
 
 mkdir -p ~/sklep && cd ~/sklep
 curl -fL -o sklep.zip "$ZIP_URL"
