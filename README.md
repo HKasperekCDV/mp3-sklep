@@ -14,7 +14,7 @@ Sklep w formacie ZIP: [ostatnia wersja, czyli v1.0.3](https://github.com/HKasper
 
 ### Wordpress playground
 
-Mona uruchomić [Jednym kliknięciem](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/HKasperekCDV/mp3-sklep/refs/heads/main/blueprint.json)
+Można uruchomić [Jednym kliknięciem](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/HKasperekCDV/mp3-sklep/refs/heads/main/blueprint.json)
 
 ## GitHub Codespaces
 1. Uruchom codespaces i wpisz w terminalu `./przygotuj-sklep.sh`
@@ -118,7 +118,7 @@ Blokada logowania:
 ![blokada logowania](zrzuty/l7-blokada-logowania.png)
 
 ### Pliki i konfiguracja
-- `wp-config.php`: `DISALLOW_FILE_EDIT`, `WP_AUTO_UPDATE_CORE`, `DORCE_SSL_ADMIN`, wyłączony `WP_DEBUG` i `WP_DEBUG_DISPLAY`
+- `wp-config.php`: `DISALLOW_FILE_EDIT`, `WP_AUTO_UPDATE_CORE`, `FORCE_SSL_ADMIN`, wyłączony `WP_DEBUG` i `WP_DEBUG_DISPLAY`
 ![zrzut](zrzuty/l7-wp-config.png)
 
 - edytor plików zniknął z panelu
