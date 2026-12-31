@@ -168,7 +168,7 @@ WooCommerce 11.4.2
 
 Two Factor 0.17.0
 
-Limit Login Attempts Reloaded 3.14.14
+Limit Login Attempts Reloaded 3.4.14
 
 Ipsum (motyw aktywny) 1.0
 
