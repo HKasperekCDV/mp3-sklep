@@ -156,8 +156,11 @@ wynik po:
 Przed:
 ![przed](zrzuty/l8-naglowki-przed.png)
 
-Po (w kodzie pomógł mi AI - Claude):
-![po](zrzuty/l8-mu-plugin-naglowki.png)
+w kodzie pomógł mi AI - Claude:
+![kod](zrzuty/l8-mu-plugin-naglowki.png)
+
+po:
+![po](zrzuty/l8-naglowki-po.png)
 
 Wykonywałem te zadania na Playground, gdzie nie ma Apache, wiec stąd blokada XML-RPC i nagłówki wykonuje mu-plugin zamiast htaccess
 
