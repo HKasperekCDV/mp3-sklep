@@ -163,6 +163,14 @@ uploads htaccess:
 wynik po:
 ![wynik](zrzuty/l7-xmlrpc-po.png)
 
+- uprawnienia: katalogi 755, pliki 644, `wp-config` 640
+
+przed (z skryptem do terminala w Playground pomógł mi AI - Claude):
+![przed](zrzuty/l7-uprawnienia-przed.png)
+
+po (z skryptem do terminala w Playground pomógł mi AI - Claude):
+![po](zrzuty/l7-uprawnienia-po.png)
+
 - usunąłem publicznie dostępny `debug.log` ręcznie
 
 - dodałem nagłówki bezpieczeństwa
