@@ -1,0 +1,16 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "steps": [
+    {
+      "step": "importWordpressFiles",
+      "wordPressFilesZip": {
+        "resource": "url",
+        "url": "https://github.com/HKasperekCDV/mp3-sklep/releases/download/v1.0.1/efficient_hardware_v1_0_1.zip"
+      }
+    }
+  ]
+  ]
+}
