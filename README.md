@@ -81,6 +81,19 @@ Suma 1749,98zł w tym VAT
 
 ## WooCommerce vs PrestaShop 9
 
+| Kryteria              | WooCommerce                            | PrestaShop 9                              
+|-----------------------|----------------------------------------|-------------------------------------------
+| Architektura          | wtyczka do WordPressa                  | samodzielna aplikacja                     
+| Środowisko lab        | Playground, Codespaces                 | Codespaces, Docker                        
+| Warianty produktu     | atrybuty i warianty                    | kombinacje                                
+| VAT                   | klasy podatkowe i stawki               | podatki i reguły podatków                 
+| API                   | Store API i REST API                   | Admin API                                 
+| Rozszerzenia i koszty | wtyczka darmowa, część dodatków płatna | aplikacja darmowa, wiele modułów płatnych 
+| treści i blog         | wbudowany blog i strony                | strony CMS, blog przez moduł              
+
+tabelka utworzona przy pomocy [tego narzedzia](https://www.tablesgenerator.com/markdown_tables)
+
+
 Wybrałem WooCommerce, bo znam ekosystem WordPressa z MP1 i MP2, ma duo wtyczek i rozszerza WordPressa o sklep, który sam jest CMS'em do tworzenia stron i blogów
 
 - mała firma z blogiem - poleciłbym WooCommerce, bo blog, strona i sklep są w jednym miejscu
