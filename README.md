@@ -6,7 +6,7 @@ Autor: Hubert Kasperek
 
 **Demo z Wordpress Playground**
 
-[Kliknij by otworzyć](playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/HKasperekCDV/mp3-sklep/refs/heads/main/blueprint.json)
+[Kliknij by otworzyć](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/HKasperekCDV/mp3-sklep/refs/heads/main/blueprint.json)
 
 Sklep w formacie ZIP: [ostatnia wersja, czyli v1.0.3](https://github.com/HKasperekCDV/mp3-sklep/releases/download/v1.0.3/efficient_hardware_v1_0_3.zip)
 
