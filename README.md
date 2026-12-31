@@ -89,7 +89,8 @@ Suma 1749,98zł w tym VAT
 | VAT                   | klasy podatkowe i stawki               | podatki i reguły podatków                 
 | API                   | Store API i REST API                   | Admin API                                 
 | Rozszerzenia i koszty | wtyczka darmowa, część dodatków płatna | aplikacja darmowa, wiele modułów płatnych 
-| treści i blog         | wbudowany blog i strony                | strony CMS, blog przez moduł              
+| treści i blog         | wbudowany blog i strony                | strony CMS, blog przez moduł  
+| Motyw i Checkout      | motyw blokowy, checkout z bloków       | motyw Hummingbird
 
 tabelka utworzona przy pomocy [tego narzedzia](https://www.tablesgenerator.com/markdown_tables)
 
