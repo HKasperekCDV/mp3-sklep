@@ -187,21 +187,21 @@ po:
 Wykonywałem te zadania na Playground, gdzie nie ma Apache, wiec stąd blokada XML-RPC i nagłówki wykonuje mu-plugin zamiast htaccess
 
 ### Komponenty
-Wordpress 7.2
 
-WooCommerce 11.4.2
+| Komponent                                | Wersja | Żródło        | Aktualizacja | Auto-update            |
+|------------------------------------------|--------|---------------|--------------|------------------------|
+| WordPress                                | 7.2    | Wordpress.org | 26.12.2026   | tylko drobne poprawki  |
+| WooCommerce                              | 11.4.2 | Wordpress.org | 30.12.2026   | tak                    |
+| Two Factor                               | 0.17.0 | Wordpress.org | 30.12.2026   | tak                    |
+| Limit Login Attempts Reloaded            | 3.4.14 | Wordpress.org | 30.12.2026   | tak                    |
+| Ipsum (motyw aktywny)                    | 1.0    | Wordpress.org | 30.12.2026   | tak                    |
+| Twenty Twenty-Five (motyw zapasowy)      | 1.5    | Wordpress.org | 30.12.2026   | tak                    |
+| MF Hardening (mu-plugin)                 | -      | własny plik   | 31.12.2026   | nie, zmieniany ręcznie |
+| Playground bez autologowania (mu-plugin) | -      | własny plik   | 31.12.2026   | nie, zmieniany ręcznie |
 
-Two Factor 0.17.0
-
-Limit Login Attempts Reloaded 3.4.14
-
-Ipsum (motyw aktywny) 1.0
-
-Twenty Twenty-Five (motyw zapasowy) 1.5
+tabelka utworzona przy pomocy [tego narzedzia](https://www.tablesgenerator.com/markdown_tables)
 
 Playground bez autologowania - mu-plugin, własny plik, zakodowany przy pomocy AI - Claude, by naprawic błąd logowania w playground po aktywacji 2fa
-
-MF Hardening (mu-plugin) - własny plik, zmieniamy ręcznie
 
 ### Role
 Administrator - uprawnienia do wszystkiego: wtyczki, motywy, uzytkownicy, ustawienia, posiada tylko uzytkownik admin (Hubert Kasperek)
