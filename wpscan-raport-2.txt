@@ -1,0 +1,89 @@
+[i] Updating the Database ...
+[i] Update completed.
+
+[+] URL: http://127.0.0.1:9400/ [127.0.0.1]
+[+] Started: Thu Dec 31 16:27:29 2026
+[+] Command Line: wpscan --update --url http://127.0.0.1:9400 --enumerate vp,u --plugins-detection passive --themes-detection passive --api-token [REDACTED] --no-banner --format cli-no-colour
+[+] Hostname: codespaces-8c0029
+
+Interesting Finding(s):
+
+[+] Headers
+ | Interesting Entries:
+ |  - x-powered-by: PHP/8.3.38
+ |  - referrer-policy: strict-origin-when-cross-origin
+ |  - permissions-policy: camera=(), microphone=(), geolocation=()
+ |  - content-security-policy-report-only: default-src 'self'; img-src 'self' data: https:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-ancestors 'self'
+ | Found By: Headers (Passive Detection)
+ | Confidence: 100%
+
+[+] WordPress readme found: http://127.0.0.1:9400/readme.html
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+
+[+] Debug Log found: http://127.0.0.1:9400/wp-content/debug.log
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+ | Reference: https://codex.wordpress.org/Debugging_in_WordPress
+
+[+] The external WP-Cron seems to be enabled: http://127.0.0.1:9400/wp-cron.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 60%
+ | References:
+ |  - https://www.iplocation.net/defend-wordpress-from-ddos
+ |  - https://github.com/wpscanteam/wpscan/issues/1299
+
+[+] WordPress version 7.2 identified (Latest, released on 2026-12-08).
+ | Found By: Rss Generator (Passive Detection)
+ |  - http://127.0.0.1:9400/feed/, <generator>https://wordpress.org/?v=7.2</generator>
+ | Confirmed By: Rss Generator (Passive Detection)
+ |  - http://127.0.0.1:9400/comments/feed/, <generator>https://wordpress.org/?v=7.2</generator>
+
+[+] WordPress theme in use: ipsum
+ | Location: http://127.0.0.1:9400/wp-content/themes/ipsum/
+ | Latest Version: 1.0 (up to date)
+ | Last Updated: 2026-12-08 12:00am GMT (23 days ago, per WordPress.org)
+ | Active Installs: 100,000 (per WordPress.org)
+ | Readme: http://127.0.0.1:9400/wp-content/themes/ipsum/readme.txt
+ | Style URL: http://127.0.0.1:9400/wp-content/themes/ipsum/style.css
+ | Style Name: Ipsum
+ | Style URI: https://wordpress.org/themes/ipsum/
+ | Description: Ipsum is a blank canvas built around the blogging experience, our proposal for what a default theme ...
+ | Author: the WordPress team
+ | Author URI: https://wordpress.org
+ |
+ | Found By: Urls In Homepage (Passive Detection)
+ | Confirmed By: Urls In 404 Page (Passive Detection)
+ |
+ | Version: 1.0 (80% confidence)
+ | Found By: Style (Passive Detection)
+ |  - http://127.0.0.1:9400/wp-content/themes/ipsum/style.css, Match: 'Version: 1.0'
+
+[+] Enumerating Vulnerable Plugins (via Passive Methods)
+[i] No plugins Found.
+[+] Enumerating Users (via Passive and Aggressive Methods)
+
+[+] admin
+ | Found By: Wp Json Api (Aggressive Detection)
+ |  - http://127.0.0.1:9400/wp-json/wp/v2/users/?per_page=100&page=1
+
+ Brute Forcing Author IDs -: |==============
+[+] redaktor-test
+ | Found By: Author Id Brute Forcing - Author Pattern (Aggressive Detection)
+=====
+[+] kierownik-test
+ | Found By: Author Id Brute Forcing - Author Pattern (Aggressive Detection)
+==============================|
+[i] 3 user(s) Identified.
+[+] WPScan DB API OK
+ | Plan: free
+ | Requests Done (during the scan): 4
+ | Requests Remaining: 15
+[+] Finished: Thu Dec 31 16:29:06 2026
+[+] Requests Done: 73
+[+] Cached Requests: 8
+[+] Most response codes received: 200: 47, 404: 22, 302: 2, 403: 1, 301: 1
+[+] Data Sent: 20.851 KB
+[+] Data Received: 19.143 MB
+[+] Memory used: 305.457 MB
+[+] Elapsed time: 00:01:37
