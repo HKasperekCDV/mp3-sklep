@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+x-powered-by: PHP/8.3.38
+content-type: text/html; charset=UTF-8
+link: <https://legendary-fishstick-6vw979xwvpqw3qgv-9400.app.github.dev/wp-json/>; rel="https://api.w.org/"
+Date: Thu, 31 Dec 2026 13:53:45 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
