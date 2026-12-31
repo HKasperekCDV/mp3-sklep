@@ -94,7 +94,7 @@ Suma 1749,98zł w tym VAT
 tabelka utworzona przy pomocy [tego narzedzia](https://www.tablesgenerator.com/markdown_tables)
 
 
-Wybrałem WooCommerce, bo znam ekosystem WordPressa z MP1 i MP2, ma duo wtyczek i rozszerza WordPressa o sklep, który sam jest CMS'em do tworzenia stron i blogów
+Wybrałem WooCommerce, bo znam ekosystem WordPressa z MP1 i MP2, ma dużo wtyczek i rozszerza WordPressa o sklep, który sam jest CMS'em do tworzenia stron i blogów
 
 - mała firma z blogiem - poleciłbym WooCommerce, bo blog, strona i sklep są w jednym miejscu
 - sklep z 5000 produktów - bardziej poleciłbym PrestaShop bo jest typowo do tego przeznaczona
