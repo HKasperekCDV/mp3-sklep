@@ -5,7 +5,7 @@
   "features": { "networking": true },
   "steps": [
     {
-      "step": "importWordpressFiles",
+      "step": "importWordPressFiles",
       "wordPressFilesZip": {
         "resource": "url",
         "url": "https://github.com/HKasperekCDV/mp3-sklep/releases/download/v1.0.1/efficient_hardware_v1_0_1.zip"
